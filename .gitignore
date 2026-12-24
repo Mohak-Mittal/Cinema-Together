@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+
+# Never commit movie or music binaries
+movies/*
+!movies/.gitkeep
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.mp3
+*.wav
